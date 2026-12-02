@@ -1,7 +1,7 @@
 {
-    "version": "0.1.4",
-    "released": "2026-11-26",
-    "notes": "",
+    "version": "0.1.5",
+    "released": "2026-12-02",
+    "notes": "Automatic follow-ups for late payers, with a daily heads-up and a stop button.",
     "size": "",
-    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.4/Atlas-Setup-0.1.4.exe"
+    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.5/Atlas-Setup-0.1.5.exe"
 }
