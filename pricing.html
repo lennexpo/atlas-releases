@@ -445,7 +445,7 @@ $('payForm').addEventListener('submit',function(ev){
  var ctrl=new AbortController();var timer=setTimeout(function(){ctrl.abort()},55000);
  fetch(API+'/pay/checkout',{method:'POST',headers:{'Content-Type':'application/json'},signal:ctrl.signal,
   body:JSON.stringify({product:sel.id,months:m,name:name.slice(0,120),email:email.slice(0,200),phone:phone.slice(0,30),website:'',
-   note:('Atlas licence for '+co+'. Atlas sign-in email: '+email).slice(0,500)})})
+   note:('Atlas licence for '+co+'. Atlas sign-in email: '+email+(function(){try{var r=localStorage.getItem('atlas-ref');return r?'. Ref: '+r:''}catch(e){return ''}})()).slice(0,500)})})
  .then(function(r){return r.json().catch(function(){return null}).then(function(j){return {r:r,j:j}})})
  .then(function(x){
   clearTimeout(timer);
@@ -483,6 +483,10 @@ fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r
  if(!v||!v.file)return;
  document.querySelectorAll('[data-dl]').forEach(function(a){a.href=v.file;a.setAttribute('download','')});
 }).catch(function(){});
+</script>
+<script>
+/* Remember a referral link (?ref=CODE) so the install page and checkout can show the code. */
+(function(){try{var m=location.search.match(/[?&]ref=([A-Za-z0-9_-]{3,24})/);if(m)localStorage.setItem('atlas-ref',m[1].toUpperCase())}catch(e){}})();
 </script>
 </body>
 </html>

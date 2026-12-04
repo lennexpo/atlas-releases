@@ -832,5 +832,9 @@ fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(v=
 })();
 (function(){var m=document.getElementById('rcM');document.querySelectorAll('.rc-sw button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.rc-sw button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});m.textContent='Paid '+b.dataset.m})})})();
 </script>
+<script>
+/* Remember a referral link (?ref=CODE) so the install page and checkout can show the code. */
+(function(){try{var m=location.search.match(/[?&]ref=([A-Za-z0-9_-]{3,24})/);if(m)localStorage.setItem('atlas-ref',m[1].toUpperCase())}catch(e){}})();
+</script>
 </body>
 </html>
