@@ -1,7 +1,7 @@
 {
-    "version": "0.1.5",
-    "released": "2026-12-02",
-    "notes": "Automatic follow-ups for late payers, with a daily heads-up and a stop button.",
+    "version": "0.1.8",
+    "released": "2026-12-05",
+    "notes": "Sign in with Google or Microsoft now goes straight in, and referral codes work on every sign-in.",
     "size": "",
-    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.5/Atlas-Setup-0.1.5.exe"
+    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.8/Atlas-Setup-0.1.8.exe"
 }
