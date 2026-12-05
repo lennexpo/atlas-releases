@@ -1,7 +1,7 @@
 {
-    "version": "0.1.16",
-    "released": "2026-12-05",
-    "notes": "Easier document import with fill-in form, tidier Settings, new Business menu section.",
+    "version": "0.1.17",
+    "released": "2026-12-06",
+    "notes": "Dashboard chart now shows cash received by month for the whole year, with the amount shown when you hover a bar.",
     "size": "",
-    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.16/Atlas-Setup-0.1.16.exe"
+    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.17/Atlas-Setup-0.1.17.exe"
 }
