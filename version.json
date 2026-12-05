@@ -1,7 +1,7 @@
 {
-    "version": "0.1.10",
+    "version": "0.1.11",
     "released": "2026-12-05",
-    "notes": "New agreement screen at sign-in, and automatic payment emails are on once you agree. Switch them off any time in Settings.",
+    "notes": "Agreement screen at sign-in is now two steps. Automatic payment emails can be switched off any time in Settings.",
     "size": "",
-    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.10/Atlas-Setup-0.1.10.exe"
+    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.11/Atlas-Setup-0.1.11.exe"
 }
