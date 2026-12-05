@@ -1,7 +1,7 @@
 {
-    "version": "0.1.12",
+    "version": "0.1.13",
     "released": "2026-12-05",
-    "notes": "Terms and Privacy are now one flow with a single tick box.",
+    "notes": "Portfolio now tracks live Bitcoin (BTC-USD).",
     "size": "",
-    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.12/Atlas-Setup-0.1.12.exe"
+    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.13/Atlas-Setup-0.1.13.exe"
 }
