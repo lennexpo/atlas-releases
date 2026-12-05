@@ -1,7 +1,7 @@
 {
-    "version": "0.1.14",
+    "version": "0.1.15",
     "released": "2026-12-05",
-    "notes": "Archive added to the menu, with PDF import.",
+    "notes": "PDF import now adds documents to the Finance tabs.",
     "size": "",
-    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.14/Atlas-Setup-0.1.14.exe"
+    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.15/Atlas-Setup-0.1.15.exe"
 }
