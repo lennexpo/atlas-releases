@@ -1,7 +1,7 @@
 {
-    "version": "0.1.18",
+    "version": "0.1.19",
     "released": "2026-12-06",
-    "notes": "Dashboard now shows cash received: a full-year chart with the amount on hover, and a cash received card.",
+    "notes": "Small improvements to Clientele.",
     "size": "",
-    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.18/Atlas-Setup-0.1.18.exe"
+    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.19/Atlas-Setup-0.1.19.exe"
 }
