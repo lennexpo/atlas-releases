@@ -1,7 +1,7 @@
 {
-    "version": "0.1.8",
+    "version": "0.1.9",
     "released": "2026-12-05",
-    "notes": "Sign in with Google or Microsoft now goes straight in, and referral codes work on every sign-in.",
+    "notes": "Automatic payment emails are now on by default (they send only after you agree), plus Google and Microsoft sign-in.",
     "size": "",
-    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.8/Atlas-Setup-0.1.8.exe"
+    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.9/Atlas-Setup-0.1.9.exe"
 }
