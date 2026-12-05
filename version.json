@@ -1,7 +1,7 @@
 {
-    "version": "0.1.13",
+    "version": "0.1.14",
     "released": "2026-12-05",
-    "notes": "Portfolio now tracks live Bitcoin (BTC-USD).",
+    "notes": "Archive added to the menu, with PDF import.",
     "size": "",
-    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.13/Atlas-Setup-0.1.13.exe"
+    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.14/Atlas-Setup-0.1.14.exe"
 }
