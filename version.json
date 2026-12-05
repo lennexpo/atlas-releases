@@ -1,7 +1,7 @@
 {
-    "version": "0.1.9",
+    "version": "0.1.10",
     "released": "2026-12-05",
-    "notes": "Automatic payment emails are now on by default (they send only after you agree), plus Google and Microsoft sign-in.",
+    "notes": "New agreement screen at sign-in, and automatic payment emails are on once you agree. Switch them off any time in Settings.",
     "size": "",
-    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.9/Atlas-Setup-0.1.9.exe"
+    "file": "https://github.com/lennexpo/atlas-releases/releases/download/v0.1.10/Atlas-Setup-0.1.10.exe"
 }
