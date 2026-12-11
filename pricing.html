@@ -177,15 +177,28 @@ footer.sf .sf-legal a:hover{color:#fff;text-decoration:underline}
 .pbtxt p.fine{margin-top:16px;color:#3f5670}
 .pbimg{display:block;width:100%;height:100%;min-height:340px;object-fit:cover;object-position:center;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
 @media(max-width:820px){.paybox{grid-template-columns:1fr;gap:0}.pbtxt{padding:30px 24px 8px}.pbimg{min-height:0;height:300px;object-position:center 40%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%);mask-image:linear-gradient(180deg,transparent 0,#000 22%)}}
+/* Floating pill menu bar above the top block (matches the reference) */
+header.bar{position:sticky;top:16px;left:auto;transform:none;z-index:300;display:flex;align-items:center;justify-content:space-between;gap:20px;width:min(1480px,calc(100% - 160px));max-width:none;margin:16px auto 0;padding:6px 6px 6px 26px;background:#fff;border:1px solid var(--line);border-radius:999px;box-shadow:0 8px 28px -14px rgba(11,31,58,.25)}
+header.bar .brand{font-size:18px;gap:10px}
+header.bar .brand img{width:30px;height:30px}
+header.bar .links{gap:6px}
+header.bar .links a{padding:9px 20px;border-radius:999px;font-size:15.5px;font-weight:500;color:var(--mu);transition:background .15s,color .15s,box-shadow .15s}
+header.bar .links a:hover{color:var(--navy)}
+header.bar .links a[aria-current]{color:var(--navy);background:#fff;box-shadow:0 0 0 1px var(--line),0 4px 14px -6px rgba(11,31,58,.28)}
+header.bar .nbtn{padding:11px 24px;border-radius:999px;font-size:15px}
+.cta{border-radius:999px}
+.top{margin:16px 12px 12px;border-radius:40px}
+.top::before{height:64px}
+@media(max-width:820px){header.bar{top:10px;margin:10px auto 0;width:calc(100% - 20px);padding:6px 6px 6px 16px}header.bar .nbtn{padding:10px 18px}.top{margin:10px 8px 8px;border-radius:28px}.top::before{height:56px}}
 </style>
 </head>
 <body>
-<div class="top">
 <header class="bar">
- <a class="brand" href="/"><img src="icon.png" alt="">Atlas</a>
- <nav class="links" aria-label="Main"><a href="/#who">Who it&rsquo;s for</a><a href="/pricing" aria-current="page">Pricing</a><a href="/install">Install</a><a href="/contact#help">FAQ</a><a href="/contact">Contact</a></nav>
- <a class="nbtn" data-dl href="/install"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 17h12"/></svg>Download</a>
+ <a class="brand" href="index.html"><img src="icon.png" alt="">Atlas</a>
+ <nav class="links" aria-label="Main"><a href="index.html#who">Who it&rsquo;s for</a><a href="pricing.html" aria-current="page">Pricing</a><a href="install.html">Install</a><a href="affiliate.html">Affiliate</a><a href="contact.html">Contact</a></nav>
+ <a class="nbtn" data-dl href="install.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 17h12"/></svg>Download</a>
 </header>
+<div class="top">
 <div class="hero">
  <h1>Simple pricing for Atlas.</h1>
  <p class="lead">One app for your invoices, clients, staff and books. Prices are in US dollars and you pay on a secure payment page.</p>
@@ -200,7 +213,7 @@ footer.sf .sf-legal a:hover{color:#fff;text-decoration:underline}
    <h2>Atlas is US$10 a month.</h2>
    <p>Download the installer, set up your company and enter the code we email you. Pay on a secure page to keep your licence active.</p>
   </div>
-  <a class="btn" data-dl href="/install">Download Atlas for Windows</a>
+  <a class="btn" data-dl href="install.html">Download Atlas for Windows</a>
  </div>
 </div>
 
@@ -275,7 +288,7 @@ footer.sf .sf-legal a:hover{color:#fff;text-decoration:underline}
  <div class="sf-in">
   <div class="sf-top">
    <div class="sf-about">
-    <a class="fbrandlink" href="/"><img class="flogo" src="ATLAS-Logo.svg" alt="Atlas"><strong class="fbrand">Invitt Digital</strong></a>
+    <a class="fbrandlink" href="index.html"><img class="flogo" src="ATLAS-Logo.svg" alt="Atlas"><strong class="fbrand">Invitt Digital</strong></a>
     <p>Quotations, invoices, receipts, clients and your books for Zimbabwe businesses, with ZIMRA dates and tax estimates alongside. Everything stays on your own computer, unless you switch on automatic follow-up emails.</p>
     <div class="sf-social">
      <a href="https://www.facebook.com/profile.php?id=61575425931711" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
@@ -285,17 +298,18 @@ footer.sf .sf-legal a:hover{color:#fff;text-decoration:underline}
    </div>
    <nav class="sf-col" aria-label="Atlas">
     <h4>Atlas</h4>
-    <a href="/#who">Who it&rsquo;s for</a>
-    <a href="/pricing">Pricing</a>
-    <a href="/install">Install</a>
-    <a href="/contact#help">FAQ</a>
+    <a href="index.html#who">Who it&rsquo;s for</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="install.html">Install</a>
+    <a href="contact.html#help">FAQ</a>
+    <a href="affiliate.html">Affiliates</a>
    </nav>
    <nav class="sf-col" aria-label="Support">
     <h4>Support</h4>
-    <a href="/contact">Contact</a>
+    <a href="contact.html">Contact</a>
     <a href="Atlas-Guide.pdf">User guide (PDF)</a>
-    <a href="/terms">Terms of Service</a>
-    <a href="/privacy">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
    </nav>
    <div class="sf-col">
     <h4>Get in Touch</h4>
@@ -306,7 +320,7 @@ footer.sf .sf-legal a:hover{color:#fff;text-decoration:underline}
   </div>
   <div class="sf-bottom">
    <span>&copy; 2026 Invitt Digital (Private) Limited, Harare, Zimbabwe</span>
-   <span class="sf-legal"><a href="/terms">Terms</a><a href="/privacy">Privacy</a></span>
+   <span class="sf-legal"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></span>
   </div>
  </div>
 </footer>
@@ -352,7 +366,7 @@ function card(p,single){
  var up=(p.kind==='monthly'&&c.length>1)?'Pay '+c.slice(0,-1).join(', ')+' or '+c[c.length-1]+' months up front.':(p.kind==='once'?'One payment.':'Pay up front.');
  d.innerHTML='<div class="pleft"><div class="ptag"></div><h3></h3><p class="psub"></p><div class="pamount"></div><div class="pnote"></div>'
   +'<button type="button" class="pbtn"></button>'
-  +'<p class="pagree">By subscribing, you agree to our <a href="/terms">Terms</a> and <a href="/privacy">Privacy Policy</a>.</p>'
+  +'<p class="pagree">By subscribing, you agree to our <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>'
   +'<a class="ptalk" href="https://wa.me/263787412809">Prefer to talk first?</a></div>'
   +'<ul class="pfeat"></ul>';
  d.querySelector('.ptag').textContent=single?'One plan':'Plan';
